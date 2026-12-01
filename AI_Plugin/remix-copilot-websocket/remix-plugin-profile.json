@@ -1,0 +1,7 @@
+{
+  "name": "remix-copilot-websocket",
+  "displayName": "Copilot WebSocket",
+  "url": "ws://127.0.0.1:3003",
+  "description": "Lokaler GitHub Copilot Plugin-Host über Remix WebSocket",
+  "version": "1.0.0"
+}

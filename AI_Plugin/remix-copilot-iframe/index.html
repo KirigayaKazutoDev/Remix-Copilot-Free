@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Remix Copilot</title>
+  </head>
+  <body>
+    <main class="panel">
+      <header>
+        <div>
+          <h1>Remix Copilot</h1>
+          <p id="connection">Verbinde mit Remix ...</p>
+        </div>
+        <span class="badge">LOCAL</span>
+      </header>
+      <button id="request-access" type="button" class="secondary">Remix-Zugriff anfragen</button>
+      <section class="provider-panel" aria-label="KI-Anbieter">
+        <label for="provider">KI-Anbieter</label>
+        <select id="provider">
+          <option value="copilot">GitHub Copilot</option>
+          <option value="ollama">Ollama (lokal)</option>
+        </select>
+        <div id="ollama-controls" class="ollama-controls" hidden>
+          <select id="ollama-model" aria-label="Ollama-Modell" disabled></select>
+          <button id="refresh-models" type="button" class="secondary refresh-button" aria-label="Ollama-Modelle aktualisieren" title="Modelle aktualisieren">↻</button>
+        </div>
+        <p id="ollama-hint" class="ollama-hint" role="status" hidden>No models loaded, or forgot to start the Ollama server?</p>
+      </section>
+      <section id="messages" aria-live="polite"></section>
+      <form id="chat-form">
+        <p class="privacy-note">Die aktuell ausgewählte Remix-Datei wird bei jeder Chat-Anfrage an den ausgewählten Anbieter übermittelt.</p>
+        <textarea id="prompt" rows="3" placeholder="Frage zu deinem Solidity-Projekt ..." required></textarea>
+        <button id="send" type="submit">Senden</button>
+      </form>
+      <p id="status" role="status"></p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

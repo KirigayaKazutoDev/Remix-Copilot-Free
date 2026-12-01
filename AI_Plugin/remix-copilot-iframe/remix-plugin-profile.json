@@ -1,0 +1,7 @@
+{
+  "name": "remix-copilot-iframe",
+  "displayName": "Copilot",
+  "url": "http://127.0.0.1:3001/",
+  "description": "Lokaler GitHub Copilot Chat im Remix-Iframe-Seitenpanel",
+  "version": "1.0.0"
+}

@@ -1,0 +1,33 @@
+:root {
+  color-scheme: dark;
+  font: 14px/1.5 system-ui, sans-serif;
+  background: #111318;
+  color: #e6e8ee;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; }
+.panel { display: flex; flex-direction: column; min-height: 100vh; padding: 14px; gap: 12px; }
+header { display: flex; align-items: flex-start; justify-content: space-between; border-bottom: 1px solid #2b303b; padding-bottom: 10px; }
+h1 { margin: 0; font-size: 17px; }
+header p, #status { margin: 3px 0 0; color: #9aa3b2; font-size: 12px; }
+.connected { color: #72d6a0; }
+.badge { border: 1px solid #465169; border-radius: 12px; padding: 2px 7px; color: #a9bbff; font-size: 10px; }
+.provider-panel { display: flex; flex-direction: column; gap: 6px; }
+.provider-panel label { color: #9aa3b2; font-size: 12px; }
+.provider-panel select { min-width: 0; padding: 7px 9px; border: 1px solid #343b49; border-radius: 6px; background: #191d25; color: inherit; font: inherit; }
+.ollama-controls { display: flex; gap: 7px; }
+.ollama-controls select { flex: 1; }
+.refresh-button { align-self: stretch; padding: 5px 10px; font-size: 18px !important; }
+.ollama-hint { margin: 0; color: #e8ba72; font-size: 12px; }
+#messages { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 9px; }
+.message { border: 1px solid #2c3240; background: #191d25; border-radius: 8px; padding: 9px 10px; }
+.message.user { border-color: #3e4d72; background: #1b2232; }
+.message strong { color: #a9bbff; font-size: 12px; }
+.message p { margin: 4px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+form { display: flex; flex-direction: column; gap: 8px; }
+.privacy-note { margin: 0; color: #9aa3b2; font-size: 11px; }
+textarea { resize: vertical; min-height: 66px; padding: 9px; border: 1px solid #343b49; border-radius: 7px; background: #191d25; color: inherit; font: inherit; }
+button { align-self: flex-end; border: 0; border-radius: 6px; padding: 8px 14px; background: #526ee8; color: white; font-weight: 600; cursor: pointer; }
+button:disabled { opacity: .55; cursor: wait; }
+button.secondary { align-self: flex-start; border: 1px solid #465169; background: transparent; color: #c5d0ff; font-size: 12px; }
